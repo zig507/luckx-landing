@@ -1,3 +1,5 @@
+> **Only dossiers on selected PUBLIC cases that LUCKX produces itself as examples may be published here. NEVER publish a customer's dossier or any customer material.**
+
 # LUCKX Dossier Archive — content guide
 
 The archive lives at https://luckx.biz/dossiers (overview) and https://luckx.biz/dossiers/<slug> (one page per dossier).
