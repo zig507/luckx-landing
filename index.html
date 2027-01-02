@@ -235,11 +235,11 @@
   </section>
 
   <footer class="w-full text-center py-6 text-xs text-zinc-600 border-t border-zinc-850">
-    &copy; 2026 LUCKX RESEARCH LLC. All rights reserved. Confidential &amp; Proprietary.
+    &copy; <span class="copyright-year">2027</span> LUCKX RESEARCH LLC. All rights reserved. Confidential &amp; Proprietary.
   </footer>
 
   <footer class="mt-8 mb-4 text-center text-xs text-zinc-500 space-x-4">
-    <span>&copy; 2026 LUCKX RESEARCH LLC</span>
+    <span>&copy; <span class="copyright-year">2027</span> LUCKX RESEARCH LLC</span>
     <span>&bull;</span>
     <a href="legal.html" class="hover:text-zinc-300 underline underline-offset-2 transition-colors">Legal Notice & Compliance</a>
     <span>&bull;</span>
@@ -250,5 +250,6 @@
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
+  <script>document.querySelectorAll('.copyright-year').forEach(e=>e.textContent=new Date().getFullYear())</script>
 </body>
 </html>
