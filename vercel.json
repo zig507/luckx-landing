@@ -1,5 +1,32 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "node scripts/build-dossiers.mjs --out dist",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/dossiers/(.*)/dossier.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "sandbox; default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline' 'self'; font-src 'self' data:"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/dossiers/README.md",
+      "destination": "/dossiers",
+      "permanent": false
+    },
+    {
+      "source": "/dossiers/(.*)/dossier.json",
+      "destination": "/dossiers",
+      "permanent": false
+    }
+  ]
 }

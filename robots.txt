@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://luckx.biz/sitemap.xml
+Sitemap: https://www.luckx.biz/sitemap.xml
