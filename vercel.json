@@ -1,10 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "node scripts/build-dossiers.mjs --out dist",
+  "buildCommand": "node scripts/build-public-cases.mjs --out dist",
   "outputDirectory": "dist",
   "headers": [
     {
-      "source": "/dossiers/(.*)/dossier.html",
+      "source": "/public-cases/(.*)/dossier.html",
       "headers": [
         {
           "key": "Content-Security-Policy",
@@ -19,14 +19,24 @@
   ],
   "redirects": [
     {
-      "source": "/dossiers/README.md",
-      "destination": "/dossiers",
+      "source": "/public-cases/README.md",
+      "destination": "/public-cases",
       "permanent": false
     },
     {
-      "source": "/dossiers/(.*)/dossier.json",
-      "destination": "/dossiers",
+      "source": "/public-cases/(.*)/dossier.json",
+      "destination": "/public-cases",
       "permanent": false
+    },
+    {
+      "source": "/dossiers",
+      "destination": "/public-cases",
+      "permanent": true
+    },
+    {
+      "source": "/dossiers/:path*",
+      "destination": "/public-cases/:path*",
+      "permanent": true
     }
   ]
 }

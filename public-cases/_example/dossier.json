@@ -1,0 +1,17 @@
+{
+  "example": true,
+  "title": "Example Public Case: How a Case Is Described",
+  "date": "2027-01-15",
+  "documentType": "Annual report",
+  "company": "Example Company (placeholder)",
+  "openingVerdict": "Placeholder text for the short Opening Verdict. Two or three sentences that summarize the overall assessment of the public source document.",
+  "findings": [
+    "Placeholder for the first key finding, written as plain text.",
+    "Placeholder for the second key finding, written as plain text.",
+    "Placeholder for the third key finding, written as plain text.",
+    "Optional fourth key finding."
+  ],
+  "sourceUrl": "https://www.sec.gov/edgar/search/",
+  "sourceLabel": "SEC EDGAR (example link)",
+  "metaDescription": "Optional: custom meta description for search engines and social shares."
+}
